@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+    }
+    
+    body{
+    background:#111;
+    color:white;
+    }
+    
+    header{
+    background:#000;
+    padding:20px;
+    }
+    
+    nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    }
+    
+    .logo{
+    color:#00ffff;
+    }
+    
+    .nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+    }
+    
+    .nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+    }
+    
+    .nav-links a:hover{
+    color:#00ffff;
+    }
+    
+    
+    .home{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    height:90vh;
+    padding:40px;
+    }
+    
+    .home-text h1{
+    font-size:30px;
+    }
+    
+    .home-text h2{
+    font-size:50px;
+    color:#00ffff;
+    }
+    
+    .home-text button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:#00ffff;
+    cursor:pointer;
+    }
+    
+    .home-img img{
+    width:260px;
+    border-radius:50%;
+    border:4px solid #00ffff;
+    }
+    
+    
+    section{
+    padding:80px 10%;
+    text-align:center;
+    }
+    
+    .skills-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+    }
+    
+    .skill{
+    background:#222;
+    padding:15px 25px;
+    border-radius:10px;
+    }
+    
+    .projects-container{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    margin-top:30px;
+    flex-wrap:wrap;
+    }
+    
+    .project{
+    background:#222;
+    padding:20px;
+    width:250px;
+    border-radius:10px;
+    }
+    
+    footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    margin-top:40px;
+    }
+    .menu-btn{
+        display:none;
+        font-size:28px;
+        cursor:pointer;
+        }
+        
+        /* MOBILE */
+        
+        @media (max-width:768px){
+        
+        .home{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+        height:auto;
+        }
+        
+        .home-img img{
+        width:180px;
+        }
+        
+        .nav-links{
+        position:absolute;
+        top:70px;
+        right:0;
+        background:#000;
+        flex-direction:column;
+        width:200px;
+        padding:20px;
+        display:none;
+        }
+        
+        .nav-links.show{
+        display:flex;
+        }
+        
+        .menu-btn{
+        display:block;
+        }
+        
+        }
+        html{
+            scroll-behavior: smooth;
+            }
+            header{
+                position: sticky;
+                top: 0;
+                background: #000;
+                padding: 20px;
+                z-index: 1000;
+                }
+                                    
